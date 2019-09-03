@@ -126,7 +126,7 @@ jQuery(function($){
     })
 })
 ```
-[https://codex.wordpress.org/Javascript_Reference/wp.media]
+https://codex.wordpress.org/Javascript_Reference/wp.media
 
 
 #### 媒体库只显示当前用户的文件
