@@ -22,6 +22,7 @@ register_sidebar(
 #### 自定义组件
 1.创建一个文件存储widget继承类
 [Create Class](https://codex.wordpress.org/Widgets_API)
+https://www.wpdaxue.com/integrating-in-wordpress.html
 ```php
 class WP_Widget_UserPanel extends WP_Widget {
     public function __construct() {
