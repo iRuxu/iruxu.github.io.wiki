@@ -35,6 +35,11 @@ $.ajax( {
 } );
 ```
 
+``` query
+global $wp_query;
+$wp 当前页面查询
+```
+
 #### 清除版本
 ```sql
 DELETE FROM wp_posts WHERE post_type ='revision'
