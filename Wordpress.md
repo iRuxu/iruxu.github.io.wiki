@@ -144,3 +144,8 @@ function my_upload_media( $wp_query_obj ) {
 }
 add_action('pre_get_posts','my_upload_media');
 ```
+
+#### 解析shortcode
+```
+do_shortcode("[user_favorites]")
+```
