@@ -23,10 +23,12 @@ IP:65432@admin@admin
 ## Windows
 1. 下载[V2rayN](https://github.com/2dust/v2rayN/releases)
 2. 导入URL，修改本地PAC
+3. 启用HTTP代理，代理模式，自动启动
 
 ## Android
 1. 下载[V2rayNG](https://github.com/2dust/v2rayNG/releases)
 2. 导入地址
+3. 启动
 
 ## iOS
 1. 登录美区商店，下载i2Ray
