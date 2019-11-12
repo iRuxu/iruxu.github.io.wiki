@@ -11,7 +11,7 @@
 ## 1.安装[V2-UI](https://github.com/sprov065/v2-ui)
 ```
 sudo -i
-bash <(curl -Ls https://blog.sprov.xyz/v2-ui.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/sprov065/v2-ui/master/v2-ui.sh)
 ```
 ## 2.登录面板
 IP:65432@admin@admin
