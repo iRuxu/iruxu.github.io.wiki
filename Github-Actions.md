@@ -13,5 +13,6 @@ https://github.com/JamesIves/github-pages-deploy-action
 https://github.com/manyuanrong/setup-ossutil  
 需在阿里云OSS生成AccessKey ID和AccessKey Secret  
 
+# secrets
 不能明文显示的内容，可以存放在项目的secrets中  
 通过$name调用作为变量  
